@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Okato — Creator · Developer · Artist</title>
+    <meta name="description"
+        content="Okato's creative portfolio — projects, programs, art, content, and more. One place for everything." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- ===== SCROLL PROGRESS BAR ===== -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- ===== PAGE LOADER ===== -->
+    <div class="loader" id="loader">
+        <div class="loader__bar"></div>
+    </div>
+
+    <!-- ===== CUSTOM CURSOR ===== -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- ===== NOISE OVERLAY ===== -->
+    <div class="noise-overlay"></div>
+
+
+    <!-- ===== NAV ===== -->
+    <nav class="nav" id="nav">
+        <div class="nav__status">
+            <span class="status-dot"></span>
+            <span class="status-text">Available</span>
+        </div>
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav__links" id="navLinks">
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#showcase" class="nav-link">Showcase</a></li>
+            <li><a href="#links" class="nav-link">Links</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+        <canvas id="heroCanvas"></canvas>
+        <div class="hero__content" id="heroContent">
+            <p class="hero__greeting reveal">yo, I'm</p>
+            <h1 class="hero__name reveal">Okato</h1>
+            <p class="hero__tagline reveal">
+                <span class="tagline-word">Creator</span>
+                <span class="tagline-dot">·</span>
+                <span class="tagline-word">Developer</span>
+                <span class="tagline-dot">·</span>
+                <span class="tagline-word">Artist</span>
+            </p>
+            <p class="hero__sub reveal">I don't pick one lane — I build in all of them.</p>
+            <a href="#about" class="hero__cta reveal">Scroll to Explore ↓</a>
+        </div>
+        <div class="hero__scroll-indicator">
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS MARQUEE ===== -->
+    <div class="marquee">
+        <div class="marquee__track">
+            <div class="marquee__content">
+                <span>Web3</span><span class="marquee__dot">✦</span>
+                <span>UI/UX Design</span><span class="marquee__dot">✦</span>
+                <span>Solidity</span><span class="marquee__dot">✦</span>
+                <span>React</span><span class="marquee__dot">✦</span>
+                <span>Digital Art</span><span class="marquee__dot">✦</span>
+                <span>Content Creation</span><span class="marquee__dot">✦</span>
+                <span>Python</span><span class="marquee__dot">✦</span>
+                <span>Game Dev</span><span class="marquee__dot">✦</span>
+                <span>Streaming</span><span class="marquee__dot">✦</span>
+                <span>Open Source</span><span class="marquee__dot">✦</span>
+            </div>
+            <div class="marquee__content" aria-hidden="true">
+                <span>Web3</span><span class="marquee__dot">✦</span>
+                <span>UI/UX Design</span><span class="marquee__dot">✦</span>
+                <span>Solidity</span><span class="marquee__dot">✦</span>
+                <span>React</span><span class="marquee__dot">✦</span>
+                <span>Digital Art</span><span class="marquee__dot">✦</span>
+                <span>Content Creation</span><span class="marquee__dot">✦</span>
+                <span>Python</span><span class="marquee__dot">✦</span>
+                <span>Game Dev</span><span class="marquee__dot">✦</span>
+                <span>Streaming</span><span class="marquee__dot">✦</span>
+                <span>Open Source</span><span class="marquee__dot">✦</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about section scrolly-section" id="about">
+        <span class="chapter-label" aria-hidden="true">About</span>
+        <div class="container">
+            <h2 class="section__title reveal">About Me</h2>
+            <div class="about__card glass reveal">
+                <div class="about__text">
+                    <p class="scrolly-fade">I'm a multi-disciplinary creator who thrives at the intersection of code,
+                        design, and content.
+                        Whether it's building software, creating digital art, streaming, or writing — I pour craft into
+                        everything I touch.</p>
+                    <p class="scrolly-fade">This is my corner of the internet — a single place where all my worlds
+                        collide. No labels, no
+                        limits.</p>
+                </div>
+                <div class="about__stats">
+                    <div class="stat scrolly-fade">
+                        <span class="stat__number" data-count="8">0</span>
+                        <span class="stat__label">Projects</span>
+                    </div>
+                    <div class="stat scrolly-fade">
+                        <span class="stat__number" data-count="3">0</span>
+                        <span class="stat__label">Domains</span>
+                    </div>
+                    <div class="stat scrolly-fade">
+                        <span class="stat__number" data-count="1000">0</span>
+                        <span class="stat__label">Lines of Code</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SHOWCASE (Horizontal Scrollytelling) ===== -->
+    <section class="showcase section scrolly-section" id="showcase">
+        <span class="chapter-label" aria-hidden="true">Work</span>
+        <div class="container">
+            <h2 class="section__title reveal">Showcase</h2>
+            <div class="showcase__filters reveal">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="code">Code</button>
+                <button class="filter-btn" data-filter="art">Art</button>
+                <button class="filter-btn" data-filter="content">Content</button>
+                <button class="filter-btn" data-filter="other">Other</button>
+            </div>
+        </div>
+        <div class="hscroll" id="hscroll">
+            <div class="hscroll__track" id="hscrollTrack">
+                <div class="showcase__grid">
+
+                    <article class="project-card glass reveal" data-category="code">
+                        <div class="project-card__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="16 18 22 12 16 6" />
+                                <polyline points="8 6 2 12 8 18" />
+                            </svg>
+                        </div>
+                        <h3 class="project-card__title">BlockPredict</h3>
+                        <p class="project-card__desc">Decentralized prediction markets on blockchain. Bet on outcomes,
+                            trade
+                            positions, earn rewards.</p>
+                        <div class="project-card__tags">
+                            <span>Web3</span><span>Solidity</span><span>React</span>
+                        </div>
+                        <a href="#" class="project-card__link">View Project →</a>
+                    </article>
+
+                    <article class="project-card glass reveal" data-category="code">
+                        <div class="project-card__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="3" width="20" height="14" rx="2" />
+                                <line x1="8" y1="21" x2="16" y2="21" />
+                                <line x1="12" y1="17" x2="12" y2="21" />
+                            </svg>
+                        </div>
+                        <h3 class="project-card__title">Metanest</h3>
+                        <p class="project-card__desc">A digital collectible and marketplace dApp with a sleek, modern
+                            interface.</p>
+                        <div class="project-card__tags">
+                            <span>Web3</span><span>DApp</span><span>UI/UX</span>
+                        </div>
+                        <a href="#" class="project-card__link">View Project →</a>
+                    </article>
+
+                    <article class="project-card glass reveal" data-category="art">
+                        <div class="project-card__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 19l7-7 3 3-7 7-3-3z" />
+                                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" />
+                                <path d="M2 2l7.586 7.586" />
+                                <circle cx="11" cy="11" r="2" />
+                            </svg>
+                        </div>
+                        <h3 class="project-card__title">Digital Art Collection</h3>
+                        <p class="project-card__desc">Original digital artwork — illustrations, concept art, and
+                            abstract
+                            pieces.</p>
+                        <div class="project-card__tags">
+                            <span>Art</span><span>Digital</span><span>Illustration</span>
+                        </div>
+                        <a href="#" class="project-card__link">View Gallery →</a>
+                    </article>
+
+                    <article class="project-card glass reveal" data-category="content">
+                        <div class="project-card__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="23 7 16 12 23 17 23 7" />
+                                <rect x="1" y="5" width="15" height="14" rx="2" />
+                            </svg>
+                        </div>
+                        <h3 class="project-card__title">Content & Streams</h3>
+                        <p class="project-card__desc">Gaming streams, dev logs, creative process videos, and more.</p>
+                        <div class="project-card__tags">
+                            <span>YouTube</span><span>Streaming</span><span>Video</span>
+                        </div>
+                        <a href="#" class="project-card__link">Watch Now →</a>
+                    </article>
+
+                    <article class="project-card glass reveal" data-category="code">
+                        <div class="project-card__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                            </svg>
+                        </div>
+                        <h3 class="project-card__title">Open Source Tools</h3>
+                        <p class="project-card__desc">CLI tools, libraries, and utilities I've built and shared with the
+                            community.</p>
+                        <div class="project-card__tags">
+                            <span>Python</span><span>JavaScript</span><span>Open Source</span>
+                        </div>
+                        <a href="#" class="project-card__link">Browse Repos →</a>
+                    </article>
+
+                    <article class="project-card glass reveal" data-category="other">
+                        <div class="project-card__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M8 14s1.5 2 4 2 4-2 4-2" />
+                                <line x1="9" y1="9" x2="9.01" y2="9" />
+                                <line x1="15" y1="9" x2="15.01" y2="9" />
+                            </svg>
+                        </div>
+                        <h3 class="project-card__title">More Coming Soon</h3>
+                        <p class="project-card__desc">Always cooking something new. Stay tuned for what's next.</p>
+                        <div class="project-card__tags">
+                            <span>Experiments</span><span>Ideas</span>
+                        </div>
+                        <a href="#" class="project-card__link">Stay Updated →</a>
+                    </article>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===== LINKS HUB ===== -->
+    <section class="links section scrolly-section" id="links">
+        <span class="chapter-label" aria-hidden="true">Links</span>
+        <div class="container">
+            <h2 class="section__title reveal">Find Me Everywhere</h2>
+            <p class="section__subtitle reveal">All my platforms, one click away.</p>
+            <div class="links__grid">
+
+                <a href="https://www.instagram.com/okatobean/" class="link-card glass reveal" target="_blank"
+                    rel="noopener">
+                    <svg class="link-card__icon" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                    </svg>
+                    <span class="link-card__name">Instagram</span>
+                    <span class="link-card__handle">@okatobean</span>
+                </a>
+
+                <a href="https://x.com/OkatoBean" class="link-card glass reveal" target="_blank" rel="noopener">
+                    <svg class="link-card__icon" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z" />
+                    </svg>
+                    <span class="link-card__name">Twitter / X</span>
+                    <span class="link-card__handle">@OkatoBean</span>
+                </a>
+
+                <a href="https://github.com/okatobean" class="link-card glass reveal" target="_blank" rel="noopener">
+                    <svg class="link-card__icon" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                    </svg>
+                    <span class="link-card__name">GitHub</span>
+                    <span class="link-card__handle">@okatobean</span>
+                </a>
+
+                <a href="https://www.patreon.com/cw/okatobean" class="link-card glass reveal patreon" target="_blank"
+                    rel="noopener">
+                    <svg class="link-card__icon" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M14.82 2.41c3.96 0 7.18 3.24 7.18 7.21 0 3.96-3.22 7.18-7.18 7.18-3.97 0-7.21-3.22-7.21-7.18 0-3.97 3.24-7.21 7.21-7.21M2 21.6h3.5V2.41H2V21.6z" />
+                    </svg>
+                    <span class="link-card__name">Patreon</span>
+                    <span class="link-card__handle">Support my work</span>
+                </a>
+
+                <a href="https://www.youtube.com/channel/UChR2zpeGsVwAd5quDNdaA1A" class="link-card glass reveal"
+                    target="_blank" rel="noopener">
+                    <svg class="link-card__icon" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z" />
+                    </svg>
+                    <span class="link-card__name">YouTube</span>
+                    <span class="link-card__handle">@okatobean</span>
+                </a>
+
+                <a href="https://twitch.tv/okatobean" class="link-card glass reveal" target="_blank" rel="noopener">
+                    <svg class="link-card__icon" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M11.64 5.93h1.43v4.28h-1.43m3.93-4.28H17v4.28h-1.43M7 2L3.43 5.57v12.86h4.28V22l3.58-3.57h2.85L20.57 12V2m-1.43 9.29l-2.85 2.85h-2.86l-2.5 2.5v-2.5H7.71V3.43h11.43z" />
+                    </svg>
+                    <span class="link-card__name">Twitch</span>
+                    <span class="link-card__handle">@okatobean</span>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact section scrolly-section" id="contact">
+        <span class="chapter-label" aria-hidden="true">Contact</span>
+        <div class="container">
+            <h2 class="section__title reveal">Let's Connect</h2>
+            <p class="section__subtitle reveal">Got an idea, collab, or just wanna say hi?</p>
+            <div class="contact__card glass reveal">
+                <form class="contact__form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="contactName" placeholder="Your Name" required />
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="contactEmail" placeholder="Your Email" required />
+                    </div>
+                    <div class="form-group">
+                        <textarea id="contactMessage" placeholder="What's on your mind?" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="contact__submit">
+                        Send Message
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="22" y1="2" x2="11" y2="13" />
+                            <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Okato. All vibes reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
